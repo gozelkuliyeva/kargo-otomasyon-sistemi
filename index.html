@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kargo Otomasyon Sistemi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Kargo Otomasyon Sistemi</h1>
+    <p>VTYS Projesi - PostgreSQL destekli basit web arayüzü</p>
+  </header>
+
+  <main>
+    <section class="cards">
+      <div class="card">
+        <h2>Müşteri İşlemleri</h2>
+        <p>Müşteri kayıtlarının yönetildiği bölümdür.</p>
+      </div>
+      <div class="card">
+        <h2>Kargo İşlemleri</h2>
+        <p>Kargo kayıtları ve durum bilgileri takip edilir.</p>
+      </div>
+      <div class="card">
+        <h2>Ödeme İşlemleri</h2>
+        <p>Kargoya ait ödeme bilgileri görüntülenir.</p>
+      </div>
+      <div class="card">
+        <h2>Kargo Hareketleri</h2>
+        <p>Kargonun şube, dağıtım ve teslimat süreci izlenir.</p>
+      </div>
+    </section>
+
+    <section class="form-area">
+      <h2>Kargo Durumu Sorgula</h2>
+      <input type="number" id="kargoId" placeholder="Kargo ID giriniz">
+      <button onclick="sorgula()">Sorgula</button>
+      <p id="sonuc"></p>
+    </section>
+
+    <section class="table-area">
+      <h2>Örnek Kargo Kayıtları</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Kargo ID</th>
+            <th>Takip No</th>
+            <th>Durum</th>
+            <th>Tarih</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>TRK001</td>
+            <td>Teslim Edildi</td>
+            <td>2026-06-05</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>TRK002</td>
+            <td>Dağıtımda</td>
+            <td>2026-06-05</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>TRK003</td>
+            <td>Şubede</td>
+            <td>2026-06-05</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Kocaeli Üniversitesi - Veritabanı Yönetim Sistemleri Projesi</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
